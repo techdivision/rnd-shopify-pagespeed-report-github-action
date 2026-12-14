@@ -92,7 +92,7 @@
     "pm@techdivision-marketplace": true,
     "shared@techdivision-marketplace": true,
     "shopify-plugin@shopify-ai-toolkit": true,
-    "shopify-theme@techdivision-marketplace": true
+    "shopify-dev@techdivision-marketplace": true
   },
   "enabledMcpjsonServers": [
     "atlassian",
